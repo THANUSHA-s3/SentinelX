@@ -1,0 +1,31 @@
+{
+  "train": {
+    "accuracy": 0.9598,
+    "precision": 0.9653,
+    "recall": 0.9536,
+    "f1": 0.9594,
+    "roc_auc": 0.9742,
+    "confusion": {
+      "tp": 2282,
+      "fp": 82,
+      "tn": 2325,
+      "fn": 111
+    },
+    "n": 4800
+  },
+  "test": {
+    "accuracy": 0.9583,
+    "precision": 0.9623,
+    "recall": 0.9525,
+    "f1": 0.9574,
+    "roc_auc": 0.9686,
+    "confusion": {
+      "tp": 562,
+      "fp": 22,
+      "tn": 588,
+      "fn": 28
+    },
+    "n": 1200
+  },
+  "source": "synthetic"
+}
