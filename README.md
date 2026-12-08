@@ -71,4 +71,5 @@ Browser extension that scans links live · Naive Bayes/ensemble comparison · pa
 features · Romanised Telugu/Hindi ("Tenglish") cues · deploy as WhatsApp/Telegram bot.
 
 ## Screenshort
-"C:\Users\91789\OneDrive\Documents\sentinelx.jpeg"
+<img width="1763" height="844" alt="sentinelx" src="https://github.com/user-attachments/assets/60fd0e12-e857-4fd6-a639-a4259fe1ddf3" />
+
