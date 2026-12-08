@@ -69,3 +69,4 @@ docs/REPORT.md             project report (abstract → future work)
 ## Future scope
 Browser extension that scans links live · Naive Bayes/ensemble comparison · page-content & WHOIS-age
 features · Romanised Telugu/Hindi ("Tenglish") cues · deploy as WhatsApp/Telegram bot.
+"C:\Users\91789\OneDrive\Documents\sentinelx.jpeg"
